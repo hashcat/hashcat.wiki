@@ -1,0 +1,9 @@
+====== When I click on hashcat.exe a black window flashes up and then disappears ======
+
+===== Reason =====
+
+The hashcat suite is a CLI (Command Line Interface) application.
+
+===== Fix =====
+
+Learn how to use your operating system.
