@@ -1,0 +1,16 @@
+===== Frequently asked questions =====
+
+  * [[frequently_asked_questions|FAQ]]
+
+===== Source code =====
+
+  * [[https://github.com/hashcat|Github repositories]]
+
+===== Hashcat suite =====
+
+  * [[hashcat|hashcat]] - World's fastest and most advanced password recovery utility
+  * [[hashcat_utils|hashcat-utils]] - Small utilities that are useful in advanced password cracking
+  * [[maskprocessor|maskprocessor]] - High-performance word generator with a per-position configureable charset
+  * [[statsprocessor|statsprocessor]] - Word generator based on per-position markov-chains
+  * [[princeprocessor|princeprocessor]] - Standalone password candidate generator using the PRINCE algorithm
+  * [[kwprocessor|kwprocessor]] - Advanced keyboard-walk generator with configureable basechars, keymap and routes
